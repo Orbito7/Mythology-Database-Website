@@ -1,0 +1,27 @@
+{
+  "name": "mythologywebsite",
+  "version": "1.0.0",
+  "description": "Website to learn about different mythologies",
+  "repository": {
+    "type": "git",
+    "url": "https://github.students.cs.ubc.ca/CPSC304-2025W-T1/team_104.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "initdb": "node scripts/initDB.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11",
+    "oracledb": "^6.10.0",
+    "react-router-dom": "^7.9.6"
+  }
+}
